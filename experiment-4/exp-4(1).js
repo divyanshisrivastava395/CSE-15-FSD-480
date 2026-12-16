@@ -21,7 +21,7 @@ const schema = buildSchema(`
 
 const users = [
     {
-        id: "7",
+        id: "8",
         name: "Aprajita",
         email: "aprajita@gmail.com"
     },
