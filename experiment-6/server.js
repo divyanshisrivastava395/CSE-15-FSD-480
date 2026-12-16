@@ -11,7 +11,7 @@ function serveFile(res, fileName) {
 
   fs.readFile(filePath, 'utf8', (err, data) => {
     if (err) {
-      res.status(5000).send('<h1>500 - Server Error</h1>');
+      res.status(500).send('<h1>500 - Server Error</h1>');
       return;
     }
     res.status(200).type('html').send(data);
