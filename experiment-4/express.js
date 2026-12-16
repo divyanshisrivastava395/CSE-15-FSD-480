@@ -19,7 +19,7 @@ const schema = buildSchema(`
 
 // Sample data
 const users = [
-  { id: "7", name: "ayz", email: "ayz@example.com" },
+  { id: "6", name: "ayz", email: "ayz@example.com" },
   { id: "8", name: "abc", email: "abc@example.com" },
 ];
 
