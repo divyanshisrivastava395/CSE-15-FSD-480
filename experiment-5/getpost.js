@@ -4,7 +4,7 @@ const app = express();
 
 app.get("/", (req, res) => {
     res.json({
-        message: "My message is correct"
+        message: "My message iss correct"
     });
 });
 
